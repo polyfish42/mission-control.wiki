@@ -1,1 +1,1 @@
-TBD
+![DB Schema](https://raw.githubusercontent.com/polyfish42/mission-control-wiki-assets/master/Schema.png)
