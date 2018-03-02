@@ -1,1 +1,3 @@
-TBD
+* `/login`
+* `/signup`
+* `/projects`
