@@ -3,6 +3,8 @@
 * `/signup`
 * `/projects` projects
 * `/projects/:project_id` show a project
+* `/projects/:project_id/edit` edit a project
+* `/projects/:project_id/new` new project
 * `projects/:project_id/message_boards/` show messages
 * `projects/:project_id/messages/:message_id` show message
 * `projects/:project_id/messages/:message_id/edit` edit message
