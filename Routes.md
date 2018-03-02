@@ -10,6 +10,11 @@
 * `projects/:project_id/todos/:todo_id` show todo
 * `projects/:project_id/schedule` show schedule
 * `projects/:project_id/events/:event_id` show event
+* `projects/:project_id/files/:folder_id` show folder
+* `projects/:project_id/documents/:document_id` show document
+* `projects/:project_id/documents/:document_id/edit` edit document
+* `projects/:project_id/uploads/:file_id` show file
+* `projects/:project_id/uploads/:file_id/edit` edit file
 
 
 
