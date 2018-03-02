@@ -15,6 +15,8 @@
 * `projects/:project_id/documents/:document_id/edit` edit document
 * `projects/:project_id/uploads/:file_id` show file
 * `projects/:project_id/uploads/:file_id/edit` edit file
+* `projects/:project_id/google_documents/:google_document_id` show google doc
+* `projects/:project_id/google_documents/:google_document_id/edit` edit google doc
 
 
 
