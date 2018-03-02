@@ -39,9 +39,77 @@
 # Backend Routes
 * `session/create`
 * `session/destroy`
-* `projects` index of projects
-* `projects/new` create a project
-* `POST /messages/new`
+* `GET    /projects`
+* `POST   /projects`
+* `PATCH  /projects/:id`
+* `PUT    /projects/:id`
+* `DELETE /projects/:id`
+* `GET    /messages`
+* `POST   /messages`
+* `GET    /messages/:id`
+* `PATCH  /messages/:id`
+* `PUT    /messages/:id`
+* `DELETE /messages/:id`
+* `GET    /todolists`
+* `POST   /todolists`
+* `GET    /todolists/:id`
+* `PATCH  /todolists/:id`
+* `PUT    /todolists/:id`
+* `DELETE /todolists/:id`
+* `POST   /todos`
+* `GET    /todos/:id`
+* `PATCH  /todos/:id`
+* `PUT    /todos/:id`
+* `DELETE /todos/:id`
+* `GET    /schedules`
+* `POST   /schedules`
+* `GET    /schedules/:id`
+* `PATCH  /schedules/:id`
+* `PUT    /schedules/:id`
+* `DELETE /schedules/:id`
+* `POST   /events`
+* `GET    /events/:id`
+* `PATCH  /events/:id`
+* `PUT    /events/:id`
+* `DELETE /events/:id`
+* `GET    /folders`
+* `POST   /folders`
+* `GET    /folders/:id`
+* `PATCH  /folders/:id`
+* `PUT    /folders/:id`
+* `DELETE /folders/:id`
+* `GET    /documents`
+* `POST   /documents`
+* `GET    /documents/:id`
+* `PATCH  /documents/:id`
+* `PUT    /documents/:id`
+* `DELETE /documents/:id`
+* `GET    /uploads`
+* `POST   /uploads`
+* `GET    /uploads/:id`
+* `PATCH  /uploads/:id`
+* `PUT    /uploads/:id`
+* `DELETE /uploads/:id`
+* `GET    /google_docs`
+* `POST   /google_docs`
+* `GET    /google_docs/:id`
+* `PATCH  /google_docs/:id`
+* `PUT    /google_docs/:id`
+* `DELETE /google_docs/:id`
+* `POST   /comments`
+* `GET    /comments/:id/edit`
+* `GET    /comments/:id`
+* `PATCH  /comments/:id`
+* `PUT    /comments/:id`
+* `DELETE /comments/:id`
+* `POST   /applauses`
+* `DELETE /applauses/:id`
+* `POST   /chat_messages`
+* `GET    /campfire/:id`
+* `POST   /users`
+* `PATCH  /users/:id`
+* `PUT    /users/:id`
+* `DELETE /users/:id`
 
 
 
