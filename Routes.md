@@ -7,6 +7,10 @@
 * `projects/:project_id/messages/:message_id` show message
 * `projects/:project_id/todolists/` show todolists
 * `projects/:project_id/todolists/:todo_list_id` show todolist
+* `projects/:project_id/todos/:todo_id` show todo
+* `projects/:project_id/schedule` show schedule
+* `projects/:project_id/events/:event_id` show event
+
 
 
 # Backend Routes
@@ -14,7 +18,7 @@
 * `session/destroy`
 * `projects` index of projects
 * `projects/new` create a project
-* `messages
+* `POST /messages/new`
 
 
 
