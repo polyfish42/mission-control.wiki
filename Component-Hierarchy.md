@@ -28,3 +28,18 @@ PeopleList
 # JoinProject
 JoinProjectForm
 
+# Projects
+ProjectTitles
+* ProjectTile
+  * ProfilePicLineup
+* CreateProjectForm
+
+# Project
+ShowProject
+* Tool
+* Edit
+* ProfilePicLineup
+
+EditProjectForm
+
+# To-dos
