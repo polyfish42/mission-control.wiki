@@ -70,3 +70,26 @@ ShowTodoForm
    * TodoAssignee
    * Date
 * RichTextField
+
+EditTodoForm
+* DoneCheckBox
+* TodoAssigneeInput
+   * TodoAssigneeInput
+   * DateInput
+      * DatePicker
+* RichTextField
+
+# Messages
+MessagesIndex
+* ToolHeader
+* MessageItem
+  * CommentsCount
+  * ProfilePic
+
+EditMessageForm
+* RichTextForm
+
+ShowMessageForm
+* ProfilePic
+* CommentsCount
+* Comments
