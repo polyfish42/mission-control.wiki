@@ -1,1 +1,6 @@
 ![SharedComponents](https://raw.githubusercontent.com/polyfish42/mission-control-wiki-assets/master/WireFrames/WireframesFinal/MultiFeatureComponents.png)
+![Templates](https://raw.githubusercontent.com/polyfish42/mission-control-wiki-assets/master/WireFrames/WireframesFinal/Templates.png)
+![Splash](https://raw.githubusercontent.com/polyfish42/mission-control-wiki-assets/master/WireFrames/WireframesFinal/Splash.png)
+![Login/Signup](https://raw.githubusercontent.com/polyfish42/mission-control-wiki-assets/master/WireFrames/WireframesFinal/Login.png)
+![Profile](https://raw.githubusercontent.com/polyfish42/mission-control-wiki-assets/master/WireFrames/WireframesFinal/Profile.png)
+![Projects](https://raw.githubusercontent.com/polyfish42/mission-control-wiki-assets/master/WireFrames/WireframesFinal/Projects.png)
