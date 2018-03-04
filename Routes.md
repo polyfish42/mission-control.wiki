@@ -45,8 +45,8 @@
 
 # Backend Routes
 ## Auth
-* `PUT /api/session/`
-* `DELETE /api/session/:id`
+* `POST /api/session/`
+* `DELETE /api/session/`
 ## Projects
 * `GET    /api/projects`
 * `POST   /api/projects`
