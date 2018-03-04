@@ -2,6 +2,7 @@
 ## Auth
 * `/login`
 * `/signup`
+* `/join`
 ## Projects
 * `/projects` projects
 * `/projects/:project_id` show a project
@@ -47,6 +48,8 @@
 ## Auth
 * `POST /api/session/`
 * `DELETE /api/session/`
+## Users
+* `POST /api/users/`
 ## Projects
 * `GET    /api/projects`
 * `POST   /api/projects`
