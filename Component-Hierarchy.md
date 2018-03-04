@@ -93,3 +93,27 @@ ShowMessageForm
 * ProfilePic
 * CommentsCount
 * Comments
+
+# Schedule
+* ScheduleIndex
+  * Tool Header
+  * Calendar
+    * CalendarHeader
+    * CalendarDaysTable
+    * CalendarDay
+  * EventsIndex
+    * TodoItem
+    * EventItem
+
+NewEventForm
+* DatePicker
+* RichTextField
+
+EditEventForm
+* DatePicker
+* RichTextField
+
+ShowEvent
+* EventDateDisplay
+* Edit
+* Comments
