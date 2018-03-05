@@ -1,1 +1,1 @@
-![DB Schema](https://raw.githubusercontent.com/polyfish42/mission-control-wiki-assets/master/Schema.png)
+![DB Schema](https://raw.githubusercontent.com/polyfish42/mission-control-wiki-assets/master/Drawio%20Schema.png)
