@@ -9,7 +9,7 @@
 * `/projects/:project_id/edit` edit a project
 * `/projects/:project_id/new` new project
 ## Messages
-* `projects/:project_id/message_boards/` show messages
+* `projects/:project_id/messages/` show messages
 * `projects/:project_id/messages/:message_id` show message
 * `projects/:project_id/messages/:message_id/edit` edit message
 * `projects/:project_id/messages/new` new message
